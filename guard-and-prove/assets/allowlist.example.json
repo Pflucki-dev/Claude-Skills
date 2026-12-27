@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "route": "GET /api/health",
+      "file": "app/api/health/route.ts",
+      "reason": "Public liveness probe returning only static status ok"
+    },
+    {
+      "table": "public_articles",
+      "kind": "sql-policy",
+      "method": "SELECT",
+      "reason": "Published marketing articles are intentionally readable by all visitors"
+    }
+  ]
+}

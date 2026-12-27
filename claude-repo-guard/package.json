@@ -1,0 +1,27 @@
+{
+  "name": "claude-repo-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency Claude Code plugin with PreToolUse safety guardrails, PostToolUse syntax and conflict checks, repo context mapping, secret auditing, and plugin validation.",
+  "type": "module",
+  "scripts": {
+    "dev": "node ./scripts/validate.mjs .",
+    "build": "node ./scripts/validate.mjs .",
+    "lint": "node ./scripts/validate.mjs .",
+    "test": "node --test ./test/plugin.test.mjs",
+    "audit": "node ./scripts/audit.mjs --dir .",
+    "map": "node ./scripts/repo-map.mjs --dir .",
+    "validate": "node ./scripts/validate.mjs ."
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "hooks",
+    "security",
+    "secret-scanner",
+    "repo-map"
+  ],
+  "license": "MIT"
+}

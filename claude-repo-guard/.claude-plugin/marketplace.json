@@ -1,0 +1,15 @@
+{
+  "name": "claude-repo-guard-marketplace",
+  "owner": {
+    "name": "claude-repo-guard"
+  },
+  "plugins": [
+    {
+      "name": "claude-repo-guard",
+      "source": "./",
+      "description": "Safety guardrails, instant post-edit syntax and conflict feedback, repo context mapping, secret auditing, and plugin validation for Claude Code.",
+      "version": "1.0.0",
+      "category": "development"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "claude-repo-guard",
+  "version": "1.0.0",
+  "description": "Zero-dependency Claude Code plugin providing PreToolUse safety guardrails, PostToolUse syntax and conflict checks, token-efficient repository mapping, secret and env-drift auditing, and plugin validation.",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "hooks",
+    "security",
+    "secrets",
+    "repo-map",
+    "validator"
+  ]
+}
